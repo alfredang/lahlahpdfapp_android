@@ -1,0 +1,8 @@
+<resources>
+    <color name="sand">#F3F1EB</color>
+    <style name="Theme.LahLahPdf" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/sand</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
