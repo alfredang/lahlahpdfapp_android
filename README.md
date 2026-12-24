@@ -10,6 +10,10 @@ and signatures stay on the device, and the app does not ask for the internet per
 This is the Android version of [LahLah PDF](https://github.com/alfredang/lahlahpdf) for iPhone, iPad, Mac
 and Windows. All versions save standard PDF annotations, so a file marked up on one stays editable on the others.
 
+<img src="screenshot.png" alt="LahLah PDF on Android: a signature placed on a sample agreement" width="270">
+
+**Status:** version 1.0.1 was sent to Google Play review on 24 December 2026.
+
 ## Features
 
 - **Sign**: draw a signature once, place it on any page, drag to move, resize
